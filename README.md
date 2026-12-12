@@ -4,7 +4,7 @@
 
 找词、拼画师串、试 LoRA、切换模型，再把参数抄到生图界面——这些重复操作可以放在同一个工作台里完成。梧桐提示词站以 Windows 本地使用为主，支持手动选词与 AI 辅助，Android 也可独立整理与生成，或经授权连接自己的电脑。
 
-[Windows 4.0.51 下载](https://github.com/xialing114514/mioha-prompt-station/releases/download/v4.0.51/Mioha-Prompt-Station-4.0.51-Setup.exe) · [Android 4.0.40 下载](#下载与安装) · [快速上手](docs/QUICK_START.md) · [完整使用手册](docs/README.md) · [界面截图](docs/SCREENSHOTS.md)
+[Windows 4.0.57 下载](https://github.com/xialing114514/mioha-prompt-station/releases/download/v4.0.57/Mioha-Prompt-Station-4.0.57-Setup.exe) · [Android 4.0.43 下载](#下载与安装) · [快速上手](docs/QUICK_START.md) · [完整使用手册](docs/README.md) · [界面截图](docs/SCREENSHOTS.md)
 
 [4.0.7 图解教程 PDF（8 页）](docs/pdf/mioha-prompt-station-4.0.7-illustrated-guide.pdf) · [4.0.7 文字教程 PDF（12 页）](docs/pdf/mioha-prompt-station-4.0.7-user-guide.pdf)
 
@@ -27,14 +27,14 @@
 
 | 平台 | 当前版本 | 下载 |
 | --- | --- | --- |
-| Windows 10/11 · x64 | **4.0.51** | [Windows 安装包](https://github.com/xialing114514/mioha-prompt-station/releases/download/v4.0.51/Mioha-Prompt-Station-4.0.51-Setup.exe) |
-| Android 7.0+ · 64 位 ARM | **4.0.40** | [标准 APK](https://github.com/xialing114514/mioha-prompt-station/releases/download/v4.0.51/Mioha-Android-4.0.40-arm64.apk) |
-| Android 7.0+ · 32 位 ARM | **4.0.40** | [兼容 APK](https://github.com/xialing114514/mioha-prompt-station/releases/download/v4.0.51/Mioha-Android-4.0.40-armeabi-v7a.apk) |
+| Windows 10/11 · x64 | **4.0.57** | [Windows 安装包](https://github.com/xialing114514/mioha-prompt-station/releases/download/v4.0.57/Mioha-Prompt-Station-4.0.57-Setup.exe) |
+| Android 7.0+ · 64 位 ARM | **4.0.43** | [标准 APK](https://github.com/xialing114514/mioha-prompt-station/releases/download/v4.0.57/Mioha-Android-4.0.43-arm64.apk) |
+| Android 7.0+ · 32 位 ARM | **4.0.43** | [兼容 APK](https://github.com/xialing114514/mioha-prompt-station/releases/download/v4.0.57/Mioha-Android-4.0.43-armeabi-v7a.apk) |
 | 历史公开 Skill · 可选 | **v24** | [规则包](https://github.com/xialing114514/mioha-prompt-station/releases/download/v4.0.11/mioha-model-skills-v24.zip) |
 
 Windows 安装包包含程序运行组件，电脑需要 WebView2 Runtime。当前模型规则随软件附带，历史公开 v24 ZIP 供单独查阅。Android 用户可按设备架构选择 APK，签名与既有发布版一致，可覆盖升级。
 
-Windows 已有版本可以从托盘退出程序后覆盖安装，个人资料和手机授权保留。安装包的 SHA256 校验值见发行页。[PC 4.0.51／Android 4.0.40 发行页](https://github.com/xialing114514/mioha-prompt-station/releases/tag/v4.0.51)
+Windows 已有版本可以从托盘退出程序后覆盖安装，个人资料和手机授权保留。安装包的 SHA256 校验值见发行页。[PC 4.0.57／Android 4.0.43 发行页](https://github.com/xialing114514/mioha-prompt-station/releases/tag/v4.0.57)
 
 本仓库提供安装包、APK、公开模型规则和说明文档；程序源码暂未公开。
 
@@ -96,21 +96,13 @@ NAI 在线法典直接接入原站，按单画师／画风组筛选，保留原�
 
 ## 本次更新
 
-## Windows 4.0.51
+- 应用图标恢复小梧桐头像，开屏保留眼睛标志。PC 取消额外的启动白框。主题支持在同一主题内切换浅色和深色外观。
+- AI 选词支持「反推图片」。电脑在「联网查证」旁开启，手机从「＋ → 创作设置」开启。每次最多附 4 张图片。
+- 图片反推优先使用图片已有的生成参数。视觉模型默认勾选「反推 Skill」，跟随 AI 选词的绘图模型和规则选择。使用外部视觉模型时，图片和适用规则会发送给选定服务。也可选择本地 WD14。
+- PC 整合 5 个内置工作流入口、7 种流程，Krea2 RAW 和 MOSS 可切换单采、双采。原生 LoRA 槽位支持折叠并记住选择。
+- 修复 PC 缺少旧规则资源时的启动失败。遇到旧版、自定义或未登记的规则会保留原文件，暂缓冲突更新。
 
-- 画师与风格 ZIP 与手机统一为同一套格式和校验，支持旧版手机包；保留分类、模型归属、本地和在线封面。
-- 当前版本包含此前本地修复：AI 选词有效结果与生图同步错误分开处理，避免原生节点选项错误导致已生成的提示词丢失；原生节点错误可定位到节点与字段。
-- 通用 ComfyUI 简易参数绑定、原生提示词同步和标签原名检索沿用此前本地更新。
-
-## Android 4.0.40
-
-- 修复宽屏酒馆下方露出隐藏 AI 页、聊天区未填满高度的问题，输入区保持在底部。
-- 酒馆与 AI 选词独立保存模型、连接与参数，保留旧配置迁移；模型选择不再随选项刷新回退，参数页“完成”会保存。
-- PC/手机画师包限额统一为最多 500 项、ZIP 48 MB、解压后 96 MB、清单 8 MB、单封面 10 MB；导入预览可选择缺失条目的所属模型。
-- 补充 PC 导出 WebP 封面的 Android 原生解码兼容，ZIP 系统保存限额同步为 48 MB。
-- 规则包随应用附带，默认只勾选新版，旧版保留供手动选择。
-
-[完整发布与验证范围](docs/RELEASE_4.0.51.md) · [画师包互通](docs/ARTIST_ARCHIVE.md)
+[完整发布与验证范围](docs/RELEASE_4.0.57.md) · [画师包互通](docs/ARTIST_ARCHIVE.md)
 
 <details>
 <summary>Android 4.0.29 界面演示</summary>

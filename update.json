@@ -1,19 +1,19 @@
 {
-  "version": "4.0.51",
-  "displayVersion": "4.0.51",
+  "version": "4.0.57",
+  "displayVersion": "4.0.57",
   "repository": "xialing114514/mioha-prompt-station",
   "releases": "https://github.com/xialing114514/mioha-prompt-station/releases",
-  "tag": "v4.0.51",
+  "tag": "v4.0.57",
   "platforms": [
     "windows-x64",
     "android-arm64",
     "android-armv7"
   ],
   "platformVersions": {
-    "windows-x64": "4.0.51",
-    "android-arm64": "4.0.40",
-    "android-armv7": "4.0.40"
+    "windows-x64": "4.0.57",
+    "android-arm64": "4.0.43",
+    "android-armv7": "4.0.43"
   },
-  "skillRevision": "ds-20261202-02",
+  "skillRevision": "ds-20261206-01",
   "publicSkillRevision": "2026-11-15-v24"
 }
